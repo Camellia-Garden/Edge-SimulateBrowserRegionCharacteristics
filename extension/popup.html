@@ -1,0 +1,17 @@
+<!doctype html>
+<html lang="zh-CN"><head><meta charset="utf-8"><title>随区</title>
+<link rel="stylesheet" href="popup.css"></head>
+<body>
+<header><strong>随区</strong><span>CLASH LOCALE</span><label>自动同步 <input id="enabled" type="checkbox" disabled></label></header>
+<section>
+<div id="status" role="status">正在读取 Clash…</div>
+<h1 id="place">—</h1>
+<div id="detail"></div>
+</section>
+<label class="row" for="us">美国默认时区<select id="us" disabled>
+<option value="E">东部 · 纽约</option><option value="C">中部 · 芝加哥</option>
+<option value="M">山区 · 丹佛</option><option value="P">西部 · 洛杉矶</option></select></label>
+<p>优先使用节点名中的城市。地区根据节点标签判断，不查询公网 IP。</p>
+<footer><span id="stamp"></span><button id="check">立即同步</button></footer>
+<p class="fine">只调整 ChatGPT 和 OpenAI 指定网页。不会强制刷新，也不更改系统设置。已有页面如仍显示旧语言，请先保存草稿再刷新。</p>
+<script src="popup.js"></script></body></html>

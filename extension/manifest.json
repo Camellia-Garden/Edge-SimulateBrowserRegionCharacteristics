@@ -1,0 +1,11 @@
+{
+  "manifest_version": 3,
+  "name": "随区 · Clash Locale",
+  "version": "1.0.0",
+  "description": "根据 Clash Verge 选中的 ChatGPT 节点，同步网页语言和时区。仅在本机处理。",
+  "key": "MIIBIjANBgkqhkiG9w0BAQEFAAOCAQ8AMIIBCgKCAQEAjT7206Mf5WbP6xSjdFntgdtagxbM1PL3xIk7Lj07AAjrV/0GJCI0Sooh0sDjk/31AANiBFbp8N+Mheytmf9eilmDW4Cr18r/0G/NGKJBWpur50vnfTsapP/oZFkpf8zurggxv+9hCmx+CwsPoAPTEOgq4XtPyQkfrbIHu2eWi8SLmJN3ZqzceC/OCOLJPgSY3OzmDdmRwZxHyT5/W6q6c7zl9wumordfCZ8hqxquH9ccZT84Tv++S895YEO8N1Gta5rRwL+5FbDLr1cNQ1yFpKnKgmwahuvvj47CZFx7nhS2bHmagKaPxLWmtV/GyWMasEae+i68qIV2Fppg9TfFTwIDAQAB",
+  "permissions": ["nativeMessaging", "scripting", "storage", "alarms", "declarativeNetRequestWithHostAccess"],
+  "host_permissions": ["https://chatgpt.com/*", "https://openai.com/*", "https://www.openai.com/*", "https://chat.openai.com/*"],
+  "background": { "service_worker": "worker.js" },
+  "action": { "default_title": "随区 · 查看当前地区", "default_popup": "popup.html" }
+}

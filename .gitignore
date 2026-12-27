@@ -1,0 +1,13 @@
+bridge/host.json
+bridge/*.exe
+bridge/*.pdb
+node_modules/
+*.log
+*.zip
+*.pem
+*.key
+*.yaml
+*.yml
+*.local.*
+*.crx
+.env*
